@@ -59,7 +59,7 @@ A. Dehghan, M. Cevik, and M. Bodur\
 1. **Tightening Quadratic Convex Relaxations for the AC Optimal Transmission Switching Problem** [[link]](https://optimization-online.org/wp-content/uploads/2022/12/Tightening_qc_relaxation_for_acots_Guo_Nagarajan_Bodur.pdf)\
 C. Guo, H. Nagarajan, and M. Bodur\
 *INFORMS Journal on Computing* (2025)
-1. **Copositive Duality for Discrete Energy Markets** [[link]](https://optimization-online.org/wp-content/uploads/2021/01/COPDualityApp-1.pdf)\
+1. **Copositive Duality for Discrete Energy Markets** [[link]](https://pubsonline.informs.org/doi/abs/10.1287/mnsc.2023.00906)\
 C. Guo, M. Bodur, and J. Taylor\
 *Management Science* (2025)
 1. **A Comprehensive Stochastic Programming Model for Transfer Synchronization in Transit Networks** [[link]](https://arxiv.org/pdf/2403.03130)\
